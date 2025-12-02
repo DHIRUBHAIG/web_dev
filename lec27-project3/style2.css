@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  height: 100vh;
+  width: 100vw;
+  background-color: #8ec5fc;
+  background-image: linear-gradient(0deg, #8ec5fc 0%, #e0c3fc 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box {
+  height: 580px;
+  width: 370px;
+  background-color: whitesmoke;
+  border-radius: 18px;
+  box-shadow: 0px 0px 8px 2px rgb(75, 74, 74);
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+.images img {
+  height: 100%;
+  width: 100%;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 30px;
+  margin-right: 30px;
+  gap: 24px;
+}
+.text h3 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: bolder;
+}
+.text p {
+  text-align: center;
+  font-size: 1rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+}
+.bars {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 19px;
+  align-items: center;
+}
+#anualplans {
+  display: flex;
+  height: 30%;
+  width: 85%;
+  background-color: #8ec5fc;
+  border-radius: 9px;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 1.2px 1.2px 9px 1.3px black;
+}
+@media (max-width: 370px) {
+  #anualplans {
+    flex-direction: column;
+  }
+}
+#anualplans img {
+  height: 35px;
+  width: 30px;
+  border-radius: 5px;
+}
+#anualplans p {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+#payment {
+  display: flex;
+  height: 45px;
+  width: 85%;
+  background-color: #0a2c4e;
+  border-radius: 9px;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 2px 2px 8px 2px black;
+  transition: all 0.2s 0s ease-out;
+}
+#payment button {
+  background-color: transparent;
+  color: #dfdbdb;
+  border: none;
+}
+#cancel button {
+  color: black;
+  border: none;
+  background-color: transparent;
+  font-weight: bolder;
+  font-size: 1.1rem;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+#payment:hover {
+  scale: 1.06;
+  background-color: green;
+}

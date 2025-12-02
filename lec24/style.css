@@ -1,0 +1,25 @@
+.box {
+  height: 60px;
+  width: 400px;
+  background-color: rgb(216, 152, 216);
+  border: solid black 3px;
+  transition;
+  animation: leftmovement 5s linear 0s infinite alternate;
+  position: relative;
+}
+.box:hover {
+  width: 600px;
+  background-color: aqua;
+  border-radius: 19px;
+}
+
+@keyframes leftmovement {
+  from {
+    top: 0;
+    left: 0;
+  }
+  to {
+    top: 0;
+    left: 840px;
+  }
+}

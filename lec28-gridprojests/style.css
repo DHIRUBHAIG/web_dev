@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  height: 100vh;
+  width: 100vw;
+  background-color: blueviolet;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 0.4fr 1fr;
+  padding: 10px;
+  gap: 1rem;
+}
+.box1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(240, 163, 19, 0.959);
+}
+.box2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(15, 223, 84, 0.904);
+}
+.box3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: orangered;
+}
+.box4 {
+  background-color: rgba(17, 128, 54, 0.932);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 1rem;
+  padding: 1rem;
+}
+.inbox1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(111, 238, 153, 0.801);
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+.inbox2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(14, 192, 73, 0.932);
+}
+.inbox3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(240, 163, 19, 0.959);
+}
+@media (max-width: 980px) {
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.4fr 0.4fr 1fr 1fr;
+  }
+  .box4 {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+  }
+}

@@ -1,0 +1,18 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+div {
+  color: blueviolet;
+  border: solid red 5px;
+  height: 230px;
+  width: 300px;
+  padding: 100px;
+}
+span {
+  display: inline-block;
+  border: solid orchid 4px;
+  margin: 12px;
+  padding: 12px;
+}

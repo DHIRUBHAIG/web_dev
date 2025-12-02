@@ -1,0 +1,16 @@
+/* div {
+  border: solid orchid 5px;
+  font-size: 40px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  background-color: beige;
+  height: 50vh;
+  width: 50vw;
+} */
+.container {
+  font-size: 10px;
+  word-spacing: 10px;
+  line-height: 1px;
+}
+.box {
+  font-size: 10em;
+}

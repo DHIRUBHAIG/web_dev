@@ -1,0 +1,27 @@
+/* Smooth scroll behavior */
+html, body {
+    scroll-behavior: smooth;
+  }
+  
+  /* Outer container for height demonstration */
+  .outer-container {
+    height: 300vh; /* Increased height for extensive scroll effect */
+  }
+  
+  /* Sticky container styling */
+  .sticky-container {
+    position: sticky;
+    top: 0;
+    height: 100vh;/* Hide inner content overflow */
+    display: flex;
+    align-items: start;
+    justify-content: center;
+  }
+  
+  /* Inner content styling */
+  .inner-content {
+    position: relative;
+    top: 0;
+    transition: transform 0.3s ease-out;
+  }
+  

@@ -1,0 +1,16 @@
+h1 {
+  font-size: 50px;
+  color: red;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+#p3 {
+  color: olivedrab;
+}
+.para {
+  color: darkgray;
+  background-color: palevioletred;
+}
+p,
+article {
+  width: 600px;
+}

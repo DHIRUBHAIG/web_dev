@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  border: solid darkcyan 5px;
+  background-color: bisque;
+  flex-direction: column;
+}
+p {
+  border: solid firebrick 5px;
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 640px) {
+  .container {
+    display: flex;
+    flex-direction: row;
+  }
+}
+.img {
+  border: solid black 5px;
+  height: 60px;
+  width: 150px;
+  /* overflow: auto; */
+}
+img {
+  height: 60px;
+  width: 150px;
+}

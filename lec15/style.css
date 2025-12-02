@@ -1,0 +1,35 @@
+/* * {
+  padding: 0px;
+  margin: 0px;
+} */
+
+h1 {
+  background-color: lightseagreen;
+  border: solid black 5px;
+  border-radius: 5px;
+  width: 290px;
+  height: 80px;
+  padding: 20px;
+}
+.firstpara {
+  background-color: orange;
+  border: solid black 5px;
+  border-radius: 15px;
+  border-radius: 5px;
+  width: 400px;
+  margin-left: 30 px;
+}
+.secondpara {
+  background-color: palevioletred;
+  border: solid black 5px;
+  border-radius: 5px;
+  width: 400px;
+}
+.thirdpara {
+  background-color: forestgreen;
+  border: solid black 5px;
+  border-radius: 5px;
+  width: 400px;
+  padding: 12px 23px 34px 23px;
+  margin: 12px 12px 34px 34px;
+}

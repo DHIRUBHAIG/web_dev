@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head> </head>
+  <body>
+    <h1>job application</h1>
+    <br />
+    <label for="name">Name</label>
+    <input type="text" name="name" id="name" />
+    <br />
+    <label for="eamil">Email</label>
+    <input type="text" name="emailid" id="email" />
+    <br />
+    <label for="tele">Phone</label>
+    <input
+      type="tel"
+      name="phone_no"
+      id="tele"
+      pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+      required
+    />
+    <br />
+    <label for="resume">Resume</label>
+    <input type="file" value="uploadresume" id="resume" />
+    <br />
+    <label for="expyrs">Experience (years)</label>
+    <input type="number" value="experience" id="expyrs" />
+    <br />
+    <fieldset>
+      <legend>skills</legend>
+      <input type="checkbox" value="css" id="css" />
+      <br />
+      <label for="css">CSS</label>
+      <br />
+      <input type="checkbox" value="hjava" id="html" />
+      <br />
+      <label for="html">HTML</label>
+      <br />
+      <input type="checkbox" value="java" id="java" />
+      <br />
+      <label for="java">JAVA</label>
+    </fieldset>
+    <br />
+    <label for="educ">HIGHEST EDUCATION</label>
+    <select name="education" id="educ">
+      <option value="html">HTML</option>
+      <option value="css">CSS</option>
+      <option value="java">JAVA</option>
+    </select>
+    <br />
+    <fieldset>
+      <legend>Avaiblity</legend>
+      <input type="radio" name="ava" id="fulltime" />
+      <label for="fulltime">FULL TIME</label>
+      <br />
+      <input type="radio" name="ava" id="parttime" />
+      <label for="parttime">PART TIME</label>
+      <br />
+    </fieldset>
+    <br />
+    <label for="comment">COMMENT</label>
+    <br />
+    <textarea name="comment" rows="4px" cols="12px" id="comment"></textarea>
+    <input type="button" value="Register" id="regis" />
+  </body>
+</html>

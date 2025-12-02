@@ -1,0 +1,14 @@
+.container {
+  /* height: 1700px;
+  width: 5000px; */
+  position: relative;
+  border: solid rebeccapurple 5px;
+}
+.pic2 {
+  position: absolute;
+  top: 50px;
+}
+.pic3 {
+}
+.pic4 {
+}
